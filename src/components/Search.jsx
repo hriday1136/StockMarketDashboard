@@ -51,7 +51,7 @@ const Search = () => {
         </button>
         )}
 
-        <button onClick={updateBestMatches} className='h-8 w-8 bg-indigo-600 rounded-md flex justify-center items-center m-1 p-2'>
+        <button onClick={updateBestMatches} aria-label='Search' className='h-8 w-8 bg-indigo-600 rounded-md flex justify-center items-center m-1 p-2'>
             <MagnifyingGlassIcon className='h-4 w-4 fill-gray-300'/>
         </button>
 
