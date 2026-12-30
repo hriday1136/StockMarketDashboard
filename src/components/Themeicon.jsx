@@ -13,6 +13,7 @@ const Themeicon = () => {
       ${ darkMode ? "shadow-gray-800" : null}
       `}
       onClick={toggleDarkMode}
+      aria-label="Toggle dark mode"
     >
         <MoonIcon className={`h-6 w-6 cursor-pointer stroke-1 fill-none stroke-neutral-400 
           ${darkMode ? "fill-yellow-400 stroke-yellow-400" : "fill-none stroke-neutral-400"}
